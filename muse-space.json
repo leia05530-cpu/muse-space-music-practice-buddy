@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "乐器声乐练习伙伴",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "声乐",
+    "乐器",
+    "练习"
+  ],
+  "summary": "麦克风音高检测、曲目进度与练习日历",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

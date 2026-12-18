@@ -1,0 +1,8 @@
+{
+  "description": "乐器声乐练习：麦克风音高检测、练习建议、曲目进度。",
+  "entry": "client/dist/index.html",
+  "name": "乐器声乐练习伙伴",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "music-practice-buddy"
+}
